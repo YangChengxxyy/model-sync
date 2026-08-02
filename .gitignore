@@ -35,8 +35,9 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/
+# IDE (忽略个人设置，保留共享的 .vscode/extensions.json)
+.vscode/*
+!.vscode/extensions.json
 .idea/
 *.swp
 *.swo
